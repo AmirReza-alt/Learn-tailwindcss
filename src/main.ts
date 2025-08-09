@@ -11,6 +11,7 @@ const toggleMenu = (): void => {
   const toggleClassList = (): void => {
     mobileMenu.classList.toggle("hidden");
     mobileMenu.classList.toggle("flex");
+    hamburgerButton.classList.toggle("toggle-button");
   };
 
   hamburgerButton.addEventListener("click", toggleClassList);
