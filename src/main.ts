@@ -2,10 +2,10 @@ import "./styles/style.css";
 
 const toggleMenu = (): void => {
   const hamburgerButton: HTMLButtonElement = document.getElementById(
-    "hamburger-button"
+    "hamburger-button",
   ) as HTMLButtonElement;
   const mobileMenu: HTMLElement = document.getElementById(
-    "mobile-menu"
+    "mobile-menu",
   ) as HTMLElement;
 
   const toggleClassList = (): void => {
@@ -21,7 +21,7 @@ const toggleMenu = (): void => {
 const copyRightYear = (): void => {
   const year: string = new Date().getFullYear().toString();
   const yearEl: HTMLTimeElement = document.getElementById(
-    "year"
+    "year",
   ) as HTMLTimeElement;
   yearEl.setAttribute("datetime", year);
   yearEl.textContent = year;
